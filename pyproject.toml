@@ -1,0 +1,11 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "RabbitMQ Demo Project - Асинхронные exchanges и queues"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aio-pika>=9.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.20.0",
+]
